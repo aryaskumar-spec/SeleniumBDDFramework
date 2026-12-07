@@ -1,0 +1,24 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+*.log
+
+## Reqnroll generated code
+*.feature.cs
+
+## Framework output (keep folders, ignore content)
+Reports/*
+!Reports/.gitkeep
+Logs/*
+!Logs/.gitkeep
+Screenshots/
+
+## NuGet
+*.nupkg
+packages/
